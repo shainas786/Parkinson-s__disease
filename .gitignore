@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python caches
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+*.env
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# VSCode / IDE settings
+.vscode/
+.idea/
