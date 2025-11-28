@@ -13,3 +13,6 @@ This project predicts Parkinson's disease using a Random Forest model trained on
 ```bash
 pip install -r requirements.txt
 python app.py
+
+
+Render Account: https://parkinson-s-disease-7ydu.onrender.com/
